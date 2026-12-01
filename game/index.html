@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberleaf Seasons</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="game-title">🍃 Emberleaf Seasons</div>
+    <div id="coins-label">🪙 40 coins</div>
+    <div id="topbar-actions">
+      <button id="mute-btn">🔊 Sound</button>
+      <button id="end-day-btn">End Day ⏭ (E)</button>
+    </div>
+  </header>
+  <main id="layout">
+    <aside id="left-panel">
+      <div class="panel-title">Tools</div>
+      <div id="tool-buttons"></div>
+      <div id="in-hand">In hand: Seed Pouch</div>
+      <div id="tank-label">Can: 6/6 pours</div>
+      <div id="compost-label">Compost: 0 ✦</div>
+      <button id="refill-btn">Refill at Well</button>
+      <div class="panel-title">Seeds</div>
+      <div id="seed-cards"></div>
+    </aside>
+    <section id="center-panel">
+      <canvas id="garden-canvas" width="860" height="560"></canvas>
+      <div id="toast"></div>
+      <div id="hint">Click a plot to use your tool · Arrows/WASD move · 1–4 tools · Space apply · E end day</div>
+      <div id="autotest-result"></div>
+    </section>
+    <aside id="right-panel">
+      <div id="calendar-box">
+        <div id="season-name">❀ Spring</div>
+        <div id="day-label">Day 1 of 14 · Year 1</div>
+        <div id="day-strip"></div>
+        <div id="weather-label">Today ☀ Sunny</div>
+      </div>
+      <div class="panel-title">Seed Inventory</div>
+      <div id="seed-inventory"></div>
+      <div class="panel-title">Harvest Basket</div>
+      <div id="harvest-inventory"></div>
+      <button id="sell-all-btn">Sell All</button>
+      <div class="panel-title">Season Orders</div>
+      <div id="order-cards"></div>
+      <div class="panel-title">Upgrades</div>
+      <div class="upgrade-row">
+        <button id="unlock-bed-btn">Unlock bed · 60 coins</button>
+        <button id="big-tank-btn">Big can (10 pours) · 50 coins</button>
+      </div>
+      <div class="panel-title">Almanac</div>
+      <div id="almanac-list"></div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
